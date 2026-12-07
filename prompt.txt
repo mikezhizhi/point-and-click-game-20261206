@@ -1,0 +1,9 @@
+Daily competition scan (scheduled): find the open make.fun bounty
+"best-point-and-click-game-20261206-2000" ("Make the best point-and-click
+game", $100 prize, deadline 2026-12-07T20:00Z) and enter it. Build an
+original point-and-click adventure game from scratch — painted scene with
+a character, three or more hotspots, dialogue lines, an inventory strip
+with two objects — take four real screenshots of the game in a browser,
+build the dossier with the kit's main.ts, and submit the public GitHub
+repository with the kit's transcripts bundle. Free to enter, no identity
+verification, AI participation allowed, completable by the agent alone.
